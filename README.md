@@ -6,7 +6,7 @@ Designed for scalability, precision, and an engaging user experience.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Multi-Level Question Generation:** Over 1,000+ dynamically managed questions per level  
 - **User Authentication:** Secure login and role-based access for admins and students  
@@ -18,7 +18,7 @@ Designed for scalability, precision, and an engaging user experience.
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-------------|
@@ -30,7 +30,7 @@ Designed for scalability, precision, and an engaging user experience.
 
 ---
 
-## ⚙️ Installation Guide
+##  Installation Guide
 
 1. **Clone the repository**
    ```bash
