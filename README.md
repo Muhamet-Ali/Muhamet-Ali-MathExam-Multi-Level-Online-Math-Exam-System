@@ -30,9 +30,3 @@ Designed for scalability, precision, and an engaging user experience.
 
 ---
 
-##  Installation Guide
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Muhamet-Ali/VidaMath-Online-Math-Competition-Platform.git
-   cd VidaMath-Online-Math-Competition-Platform
